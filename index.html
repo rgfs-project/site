@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>rgfs-project</title>
+  <meta name="description" content="Open-source tools built to run on your machine, keep your data in plain files, and work without an account or a subscription.">
+  <style>
+    :root {
+      --text: #1a1a1a;
+      --muted: #6b6b6b;
+      --border: #e3e3e3;
+      --bg: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 20px 0;
+    }
+
+    .nav .brand {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .nav ul {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav a {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .nav a:hover {
+      color: var(--text);
+    }
+
+    .hero {
+      padding: 96px 0 72px;
+    }
+
+    .hero h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin: 0 0 12px;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 48ch;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    section {
+      padding: 56px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    section h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 0 0 16px;
+    }
+
+    section p {
+      margin: 0 0 16px;
+      max-width: 60ch;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    section ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    section li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    section li::before {
+      content: "·";
+      position: absolute;
+      left: 4px;
+      color: var(--muted);
+    }
+
+    .repo-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .repo-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    .repo-list a {
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .repo-list a:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .repo-list .desc {
+      margin-left: 10px;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 40px 0 64px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 560px) {
+      .nav ul {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <span class="brand">rgfs-project</span>
+      <nav>
+        <ul>
+          <li><a href="#chatui">ChatUI</a></li>
+          <li><a href="#airflow-simulator">Airflow simulator</a></li>
+          <li><a href="#gearspresso">Gearspresso</a></li>
+          <li><a href="https://github.com/rgfs-project">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <h1>Software that stays yours.</h1>
+      <p>Open-source tools built to run on your machine, keep your data in plain files, and work without an account or a subscription.</p>
+    </div>
+
+    <section id="chatui">
+      <h2>ChatUI</h2>
+      <p>A self-hosted, multi-user chat interface for your own language models. It connects to llama.cpp servers and other OpenAI-compatible endpoints, and every conversation lives as a readable Markdown file you own.</p>
+      <ul>
+        <li>Conversations, files and settings are plain files in one directory you can back up or move</li>
+        <li>Replies are generated on the server and survive reloads, dropped connections and restarts</li>
+        <li>Accounts with per-user isolation, keyboard-only operation, WCAG 2.2 AA contrast in light and dark themes</li>
+      </ul>
+    </section>
+
+    <section id="airflow-simulator">
+      <h2>Airflow simulator</h2>
+      <p>An interactive 3D simulation of airflow and heat inside a mid-tower PC case. Rearrange the fans, change component power, and watch air streaks, temperatures and case pressure respond. Presets from balanced to positive pressure to chimney, live readouts in CFM and pascals, and a movable cross-section plane.</p>
+    </section>
+
+    <section id="gearspresso">
+      <h2>Gearspresso</h2>
+      <p>A print-in-place spirographic WDT tool for 51&nbsp;mm portafilters. It comes off the printer in one piece and already spins: planetary gears drive fourteen needles through the coffee bed in exact hypotrochoid curves, covering 99% of the bed in three turns.</p>
+    </section>
+
+    <section id="repositories">
+      <h2>Repositories</h2>
+      <ul class="repo-list">
+        <li><a href="https://github.com/rgfs-project/ChatGLM">ChatGLM</a><span class="desc">Markdown-canonical chat with multi-provider LLM support</span></li>
+        <li><a href="https://github.com/rgfs-project/ChatUI-Android">ChatUI-Android</a><span class="desc">ChatUI for Android</span></li>
+        <li><a href="https://github.com/rgfs-project/ChatDS">ChatDS</a><span class="desc">Planning and specifications for the chat family</span></li>
+        <li><a href="https://github.com/rgfs-project/Karts">Karts</a><span class="desc">A JavaScript project</span></li>
+        <li><a href="https://github.com/rgfs-project/impressme">impressme</a><span class="desc">An HTML project</span></li>
+        <li><a href="https://github.com/rgfs-project">All repositories</a><span class="desc">The full list on GitHub</span></li>
+      </ul>
+    </section>
+
+    <footer>
+      rgfs-project. Open-source software, MIT licensed where noted in each repository.
+    </footer>
+  </main>
+</body>
+</html>
